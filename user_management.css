@@ -1,0 +1,20 @@
+/* Pastikan ini ada di style.css kamu */
+.table-container {
+    overflow-x: auto;
+}
+
+table { 
+    width: 100%; 
+    border-collapse: separate; 
+    border-spacing: 0 10px; /* Memberikan efek baris melayang */
+}
+
+td { 
+    background: rgba(255, 255, 255, 0.03); /* Memberikan warna sedikit terang pada tiap baris */
+    padding: 15px; 
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+td:first-child { border-left: 1px solid var(--border-color); border-radius: 12px 0 0 12px; }
+td:last-child { border-right: 1px solid var(--border-color); border-radius: 0 12px 12px 0; }
